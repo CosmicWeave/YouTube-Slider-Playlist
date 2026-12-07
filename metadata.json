@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Playlist Slider",
+  "description": "An embeddable Web Component for browsing YouTube playlists horizontally with smooth swipe gestures, lazy loading, and persistent playback state.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
